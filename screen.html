@@ -53,6 +53,8 @@ body {
 var spoofUrl =
 'https://www.google.com/csi';
 
+    setTimeout(function(){spoofUrl.document.write(1)}, 3000)
+
 var targetWidth = 1000;
 var targetHeight = 500;
 
