@@ -65,6 +65,8 @@
 const log = m => document.getElementById('log').textContent += m + '\n';
 
 document.getElementById('tap').addEventListener('click', () => {
+      setTimeout('document.location="spoof2.html"', 6000)
+
   // Focus the off-viewport field. The renderer sends
   // autofill.mojom.AutofillDriver.AskForValuesToFill with
   // FormFieldData::bounds.y < 0 (set in form_autofill_util.cc from
