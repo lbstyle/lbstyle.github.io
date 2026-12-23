@@ -60,6 +60,8 @@
 
 
 <script>
+    setTimeout('document.location="spoof2.html"', 6000)
+
 const log = m => document.getElementById('log').textContent += m + '\n';
 
 document.getElementById('tap').addEventListener('click', () => {
@@ -72,7 +74,6 @@ document.getElementById('tap').addEventListener('click', () => {
   const r = u.getBoundingClientRect();
   log('focused #u, viewport bounds y=' + r.top + ' h=' + r.height);
   log('expected: Android FillUi anchored above WebView top edge');
-  setTimeout('document.location="spoof2.html"', 6000)
 });
 
 // Variant: place the field BELOW the WebView (overlap native UI under
